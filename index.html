@@ -1,0 +1,183 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>ヨルミー｜3分体験</title>
+<style>
+:root{--panel:white;--line:#e2deee;--ink:#241e39;--accent:#6340a6;--soft:#f5f2fc}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f8f7fc;font:15px/1.65 system-ui,sans-serif}main,header{width:min(94%,830px);margin:auto}header,.line{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}header{padding:13px 0}header b{font-size:19px}header b span{color:var(--accent);font-size:26px}button,select{color:inherit;font:inherit;cursor:pointer;background:white;border:1px solid var(--line);padding:10px 14px;font-weight:650;border-radius:13px;min-height:44px}select{width:100%;min-width:0;font-size:16px}button:hover{border-color:var(--accent)}.primary{background:var(--accent);color:white;width:100%;border:0;margin-top:12px}.hero{padding:24px;border-radius:24px;color:white;background:radial-gradient(circle at 88% 25%,#ffe8ad 0 24px,transparent 25px),linear-gradient(120deg,#171634,#503b82 68%,#9b6e9a);position:relative;overflow:hidden}.hero svg{display:block;margin:0 -24px -24px;width:calc(100% + 48px)}.hero small{letter-spacing:3px;color:#ffe8ad}.hero h1{margin:15px 0 0;font-size:clamp(23px,4vw,34px);line-height:1.45}h1,h2,h3,p{margin:10px 0}h2{font-size:20px}h3{font-size:17px}.card{background:white;border-radius:19px;border:1px solid var(--line);padding:18px;margin:14px 0}.pill{border-radius:20px;background:var(--soft);color:var(--accent);padding:5px 11px;font-size:13px;font-weight:bold}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.cols label{font-size:14px;font-weight:600}.price{font-size:21px;color:var(--accent)}small,footer{color:#645e74}footer{text-align:center;font-size:12px;padding:20px 4px 40px}.bubble{background:var(--soft);padding:12px 16px;border-radius:16px 16px 16px 2px;width:fit-content;max-width:92%;margin:12px 0}.me{background:var(--accent);color:white;margin-left:auto;border-radius:16px 16px 2px 16px}.choices button{display:block;width:100%;margin:8px 0;color:var(--accent)}.steps{display:flex;gap:5px;margin:0 0 16px}.steps span{flex:1;text-align:center;border-top:4px solid var(--line);font-size:13px;padding-top:6px}.steps .on{border-color:var(--accent);color:var(--accent);font-weight:bold}
+@media(max-width:550px){.cols{grid-template-columns:1fr 1fr}.cols label:last-child{grid-column:1/-1}.card{padding:14px}.hero{padding-top:18px}.hero h1{padding-right:32px}header button{font-size:13px;padding:8px}#pay62{padding:0 8px}}
+.compare61{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:14px 0}
+.compare61 table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:15px;line-height:1.5}
+.compare61 :is(th,td){padding:12px 8px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.compare61 th:first-child{width:28%;text-align:left;padding-left:14px}
+.compare61 thead{background:var(--soft);color:var(--accent)}
+.compare61 td:last-child{font-weight:700;padding-right:14px}
+.compare61 .diff61{color:var(--accent);font-weight:700;display:block;font-size:13px}
+.compare61 small{display:block;font-weight:400}
+.compare61 p{font-size:13px;margin:0;padding:12px 14px;line-height:1.6}
+@media(max-width:480px){.compare61 table{font-size:13px}.compare61 :is(th,td){padding:10px 4px}.compare61 th:first-child{padding-left:8px}.compare61 td:last-child{padding-right:8px}.compare61 .diff61{font-size:12px}}
+#pay62{background:var(--soft);padding:0 16px;border-radius:16px;margin:14px 0}
+#pay62 summary{padding:14px 0;line-height:1.6;color:var(--accent);font-weight:bold;cursor:pointer}
+#pay62 p{font-size:14px;margin:0;padding-bottom:12px}
+#pay62 label{display:block;min-width:0;font-size:14px;font-weight:bold}
+#pay62 :is(input,select){background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px;min-height:46px;font:inherit;font-size:16px;width:100%;box-sizing:border-box;margin:6px 0 12px}
+#pay62 .payFields62{display:grid;grid-template-columns:1fr 1.5fr;gap:12px}
+#pay62 .payDelta62{font-weight:bold;font-size:17px;color:var(--accent)}
+#pay62 input[aria-invalid=true]{border:2px solid #cf576a}
+@media(max-width:520px){#pay62 .payFields62{grid-template-columns:1fr;gap:0}#pay62{padding:0 10px}}
+#pay62 .goal63{border-top:1px solid var(--line);padding-top:14px}
+#pay62 .goal63 h4{margin:0 0 8px;font-size:17px}
+#pay62 .quick63{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+#pay62 .quick63 button{min-height:44px;flex:1 1 66px;width:auto;font-size:14px;padding:8px 4px;margin:0}
+#pay62 .quick63 button[aria-pressed=true]{color:white;background:#6443ad;border-color:#6443ad}
+#pay62 .goal63 td{overflow-wrap:anywhere}
+
+</style></head><body>
+<header><b><span>☾</span> ヨルミー</b><span class="pill">20歳以上向け</span><button onclick="reset64()">最初から</button></header>
+<main><div id="steps" class="steps"></div><div id="screen"></div><footer>ヨルミー 0.64 ／ 友達向け体験版<br>すべて架空のデータです。応募・送信・予約は行われません。</footer></main>
+<script>
+const el=id=>document.getElementById(id),yen=n=>n.toLocaleString('ja-JP')+'円',s={hours:5}
+const shops=[
+['CROWN','新宿','ホスト','チーム重視',2500,50,2,3000,40],
+['LUMIÈRE','六本木','ラウンジ','落ち着いた',4500,20,3,4200,30],
+['ÉCLAT','渋谷','キャバクラ','にぎやか',3500,35,2,3700,35]]
+let days,wage,mood,selected,rows26=[],ticket26='trial',slot
+function target44(x,target){
+ if(x.base===null)return {reason:'時給未設定'};
+ const gap=Math.max(0,target-x.base);
+ if(!gap)return {gap,sales:0,reason:'時給分で達成'};
+ if(!x.known)return {gap,reason:'バック率未設定'};
+ if(!x.pct)return {gap,reason:'バック率0％'};
+ const sales=Math.ceil(gap*100/x.pct);
+ if(!Number.isSafeInteger(sales))return {gap,reason:'計算範囲外'};
+ return {gap,sales,reason:''}
+}
+function compare61(r,terms=null){
+ const limits=[[1,1000000],[0,100],[1,7]];
+ const number=(v,i)=>typeof v==='number'||(typeof v==='string'&&/^\d+$/.test(v))?Number.isInteger(+v)&&+v>=limits[i][0]&&+v<=limits[i][1]?+v:null:null;
+ const format=(n,i)=>n===null?'—':i===0?yen(n):i===1?n+'％':'週'+n+'日';
+ const values=terms||[r.rate,r.pct,r.days];
+ let changed=0,unknown=false;
+ const rows=['時給','売上バック','勤務日数'].map((name,i)=>{
+ const base=number(r.base?.[i],i),offer=number(values[i],i);
+ let label='比較不可',diff=false;
+ if(base!==null&&offer!==null){
+ const delta=offer-base;
+ diff=delta!==0;
+ if(diff)changed++;
+ label=diff?(delta>0?'＋':'−')+[()=>yen(Math.abs(delta)),()=>Math.abs(delta)+'ポイント',()=>Math.abs(delta)+'日'][i]():(i===2?'最低日数と同じ':'同じ');
+ }else unknown=true;
+ return `<tr><th scope="row">${name}</th><td>${format(base,i)}${i===2&&base!==null?'〜':''}</td><td>${format(offer,i)}<small class="${diff?'diff61':''}">${label}</small></td></tr>`
+ }).join('');
+ return `<div class="compare61"><table aria-label="掲載中の求人と採用条件の比較"><thead><tr><th scope="col">項目</th><th scope="col">求人掲載</th><th scope="col">${terms?'入力中':'提示条件'}</th></tr></thead><tbody>${rows}</tbody></table>
+ <p>${unknown?'「—」は未設定または範囲外のため比較できません。':changed?'求人の表示値と異なる項目が'+changed+'件あります。':'3項目とも求人の表示値と同じです。'}勤務日数は求人の最低日数を基準にしています。</p></div>`
+}
+function amounts62(r,h,raw){
+ const valid=(v,min,max)=>/^\d+$/.test(String(v))&&Number(v)>=min&&Number(v)<=max;
+ if(!valid(r.days,1,7)||!valid(h,1,12))return '<p>勤務日数または時間を確認してください。</p>';
+ const v=raw.normalize('NFKC').trim(),sales=Number(v.replaceAll(',',''));
+ if(v&&(!/^(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)$/.test(v)||sales>999999999))return '<p role="alert">売上は0〜999,999,999円の整数で入力してください。</p>';
+ const hours=4*r.days*h;
+ function calc(rate,pct){
+ const wage=valid(rate,1,1000000)?rate*hours:null;
+ const back=!sales?0:valid(pct,0,100)?Math.round(sales*pct/100):null;
+ return [wage,back,wage===null||back===null?null:wage+back]
+ }
+ const a=calc(r.base?.[0],r.base?.[1]),b=calc(r.rate,r.pct),money=n=>n===null?'不明':yen(n);
+ const delta=a[2]===null||b[2]===null?'未設定の項目があるため差額を計算できません。':a[2]===b[2]?'4週間の合計は同額です。':'提示条件の方が'+yen(Math.abs(b[2]-a[2]))+(b[2]>a[2]?'多い':'少ない')+'試算です。';
+ const warn=valid(r.base?.[2],1,7)&&Number(r.days)<Number(r.base[2])?'<p>提示日数が求人の最低日数を下回ります。求人側は比較用の仮計算です。</p>':'';
+ return `<p>週${r.days}日 × 1日${h}時間 × 4週間 ＝ ${hours}時間</p>${warn}
+ <div class="compare61"><table aria-label="4週間の収入比較"><thead><tr><th scope="col">内訳</th><th scope="col">求人掲載</th><th scope="col">提示条件</th></tr></thead><tbody>
+ ${['時給分','売上バック','合計'].map((name,i)=>`<tr><th scope="row">${name}</th><td>${money(a[i])}</td><td>${money(b[i])}</td></tr>`).join('')}</tbody></table></div>
+ <p class="payDelta62">${delta}</p>`
+}
+function goalResult63(r,h,raw){
+ const v=raw.normalize('NFKC').trim(),target=Number(v.replaceAll(',',''));
+ if(!v)return '';
+ if(!/^(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)$/.test(v)||target<1||target>999999999)return '<p role="alert">目標は1〜999,999,999円の整数で入力してください。</p>';
+ if(!/^[1-7]$/.test(String(r.days))||!Number.isInteger(h)||h<1||h>12)return '<p>勤務日数または時間を確認してください。</p>';
+ const hours=h*4*r.days;
+ function row(rate,pct){
+ const valid=(x,min,max)=>/^\d+$/.test(String(x))&&+x>=min&&+x<=max;
+ const base=valid(rate,1,1000000)?hours*rate:null;
+ return target44({base,known:valid(pct,0,100),pct:Number(pct)},target)
+ }
+ const a=row(r.base?.[0],r.base?.[1]),b=row(r.rate,r.pct);
+ const cell=x=>x.sales==null?x.reason:x.sales===0?'0円<small>時給分で達成</small>':yen(x.sales);
+ const gap=x=>x.gap==null?'不明':yen(x.gap);
+ const message=a.sales==null||b.sales==null?'必要売上を比較できません。時給とバック率を確認してください。':a.sales===b.sales?'必要な売上は同じです。':'提示条件では必要な売上が'+yen(Math.abs(a.sales-b.sales))+(a.sales>b.sales?'少なく':'多く')+'なります。';
+ return `<p>4週間で${hours}時間働き、${yen(target)}を目指す場合</p><div class="compare61"><table aria-label="目標に必要な売上"><thead><tr><th scope="col">内訳</th><th scope="col">求人掲載</th><th scope="col">提示条件</th></tr></thead>
+ <tbody><tr><th scope="row">不足額</th><td>${gap(a)}</td><td>${gap(b)}</td></tr><tr><th scope="row">必要売上</th><td>${cell(a)}</td><td>${cell(b)}</td></tr></tbody></table></div>
+ <p class="payDelta62">${message}</p><p>必要売上は、時給分で足りない金額をバック率で割り、1円単位で切り上げた目安です。</p>`
+}
+function update63(i,value){
+ const r=rows26[i],field=el('goal63'),out=el('result63');
+ if(!field||!out||!r||r.ticket!==ticket26)return;
+ if(value!==undefined)field.value=value;
+ out.innerHTML=goalResult63(r,+el('hours62').value,field.value);
+ field.setAttribute('aria-invalid',String(!!out.querySelector('[role=alert]')));
+ const selected=field.value.normalize('NFKC').trim().replaceAll(',','');
+ document.querySelectorAll('.quick63 button[value]').forEach(b=>b.setAttribute('aria-pressed',String(selected===b.value)))
+}
+function update62(i){
+ const r=rows26[i],input=el('sales62'),out=el('amounts62');
+ if(!r||r.ticket!==ticket26||!input||!out)return;
+ out.innerHTML=amounts62(r,+el('hours62').value,input.value);
+ input.setAttribute('aria-invalid',String(!!out.querySelector('[role=alert]')));update63(i)
+}
+function pay62(r,i){
+ const h=Number.isInteger(+s.hours)&&+s.hours>=1&&+s.hours<=12?+s.hours:5;
+ return `<details id="pay62"><summary>同じ勤務時間で月収を比較する</summary>
+ <p>提示された週の勤務日数で両方を試算します。入力内容は保存・送信されません。</p>
+ <div class="payFields62"><label>1日の勤務時間<select id="hours62" onchange="update62(${i})">${Array.from({length:12},(_,j)=>`<option value="${j+1}" ${h===j+1?'selected':''}>${j+1}時間</option>`).join('')}</select></label>
+ <label>4週間のバック対象売上（円）<input id="sales62" inputmode="numeric" autocomplete="off" placeholder="空欄は0円" oninput="update62(${i})"></label></div>
+ <div id="amounts62" aria-live="polite">${amounts62(r,h,'')}</div>
+ <div class="goal63"><h4>目標月収から必要売上を逆算</h4>
+ <p>上と同じ勤務時間で計算します。対象売上の入力は不要です。</p>
+ <label>4週間の目標月収（税引き前・円）<input id="goal63" inputmode="numeric" autocomplete="off" maxlength="18" placeholder="例　300,000" oninput="update63(${i})"></label>
+ <div class="quick63">${[20,30,50].map(n=>`<button type="button" value="${n*10000}" aria-pressed="false" onclick="update63(${i},this.value)">${n}万円</button>`).join('')}<button type="button" onclick="update63(${i},'')">クリア</button></div>
+ <div aria-live="polite" id="result63"></div></div>
+ <p>時給分に売上バックを加算する場合の目安です。税金・費用・各種手当は含みません。実際の計算方法や勤務可能時間は店舗に確認してください。</p></details>`
+}
+
+function reset64(){days=2;wage=2500;mood='チーム重視';selected=null;rows26=[];slot='';show(0)}
+function show(n){
+ el('steps').innerHTML=['探す','マッチ','面接','条件比較'].map((t,i)=>'<span class="'+(i<=n?'on':'')+'">'+(i+1)+' '+t+'</span>').join('')
+ if(n===0)home()
+ else if(n===1)match()
+ else if(n===2)date()
+ else offer()
+ window.scrollTo(0,0)
+}
+function options(arr,sel,end=''){return arr.map(x=>'<option '+(x===sel?'selected':'')+' value="'+x+'">'+x+end+'</option>').join('')}
+function home(){
+ el('screen').innerHTML=`<div class="hero"><small>YORUMI　/　DEMO</small><h1>私らしい夜、見つかる。</h1>3分で求人探しから採用条件の比較まで。
+ <svg viewBox="0 0 640 78" aria-hidden="true"><path fill="#332754" d="M0 55L260 25 380 50 510 30 640 52V78H0Z"/>${Array.from({length:32},(_,i)=>{const y=20+(i*29%48);return '<rect x="'+i*20+'" y="'+y+'" width="21" height="70" fill="#1a1836"/><path d="M'+(i*20+4)+' '+(y+6)+'h3m4 0h3m-10 6h3" stroke="#f8d591" stroke-width="2"/>'}).join('')}<path d="M480 74L496 8 512 74M486 51H506M490 35H502" fill="none" stroke="#292140" stroke-width="4"/><path stroke="#f2ce93" stroke-width="3" d="M488 46H504M492 27H500"/></svg></div>
+ <div class="card"><h2>どんな働き方がいい？</h2><div class="cols"><label>週の勤務日数<select id="days" onchange="rank()">${options([1,2,3,4,5],days,'日')}</select></label><label>希望時給<select id="wage" onchange="rank()">${options([2000,2500,3000,3500,4000,4500],wage,'円〜')}</select></label><label>お店の雰囲気<select id="mood" onchange="rank()">${options(shops.map(x=>x[3]),mood)}</select></label></div></div>
+ <h2>架空の求人 3件</h2><small>勤務日数・時給・雰囲気の3項目が合う順に表示します。</small><div id="results"></div>`
+ rank()
+}
+function rank(){
+ days=+el('days').value;wage=+el('wage').value;mood=el('mood').value
+ el('results').innerHTML=shops.map((a,i)=>({a,i,score:[days>=a[6],wage<=a[4],mood===a[3]].filter(Boolean).length})).sort((a,b)=>b.score-a.score).map(({a,i,score})=>`<article class="card"><div class="line"><small>${a[1]} ／ ${a[2]}</small><span class="pill">希望一致 ${Math.round(score*100/3)}%</span></div><h2>${a[0]}</h2><b class="price">時給 ${yen(a[4])}</b>　週${a[6]}日〜<p>${a[3]}　／　売上バック ${a[5]}％</p><button class="primary" onclick="selected=${i};show(1)">このお店とマッチを体験 →</button></article>`).join('')
+}
+function panel(title,content){
+ el('screen').innerHTML=`<button onclick="show(0)">← 求人に戻る</button><div class="card"><span class="pill">${shops[selected][0]} ／ 模擬体験</span><h2>${title}</h2>${content}</div>`
+}
+function match(){
+ panel('マッチ成立！',`<small>店舗担当者（自動応答）</small><div class="bubble">はじめまして。どの条件を確認したいですか？</div><div id="reply"></div><div class="choices"><button onclick="answer(0)">勤務日数について聞く</button><button onclick="answer(1)">給与について聞く</button></div><button class="primary" onclick="show(2)">面接日程の調整へ →</button>`)
+}
+function answer(i){
+ const a=shops[selected]
+ el('reply').innerHTML=`<div class="bubble me">${i?'時給と売上バックを教えてください。':'週'+days+'日で働けますか？'}</div><div class="bubble">${i?'掲載時給は'+yen(a[4])+'、バック率は'+a[5]+'％です。面接後の提示条件も確認してください。':days>=a[6]?'はい、週'+days+'日で相談できます。':'この求人は週'+a[6]+'日からです。'}</div>`
+}
+function date(){
+ panel('面接の候補を選ぶ','<p>練習用の日時です。実際の予約は入りません。</p><div class="choices">'+['来週の火曜 18:00','来週の木曜 20:00','来週の土曜 19:00'].map(t=>`<button onclick="slot=this.textContent;show(3)">${t}</button>`).join('')+'</div><button onclick="show(1)">← 会話へ戻る</button>')
+}
+function offer(){
+ const a=shops[selected],r={ticket:ticket26,base:a.slice(4,7),days:Math.max(days,a[6]),rate:a[7],pct:a[8]}
+ rows26=[r]
+ panel('採用条件を比べる',`<small>模擬面接　${slot}</small><p>面接後の提示条件を用意しました。時給とバック率の両方を比べてみましょう。</p>${compare61(r)}${pay62(r,0)}<button class="primary" onclick="reset64()">体験を終えて最初に戻る</button>`)
+ el('pay62').open=true
+}
+reset64()
+</script></body></html>
