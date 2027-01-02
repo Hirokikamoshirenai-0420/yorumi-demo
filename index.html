@@ -1,6 +1,6 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
-<title>ヨルミー｜求人・採用の3分体験 v15.0</title>
+<title>ヨルミー｜求人・採用の3分体験 v16.0</title>
 <meta name="theme-color" content="#f3effb"><meta name="description" content="東京の夜の仕事を、求職者と店舗の両側から体験。ログイン不要、18歳以上向けの架空求人デモです。">
 <style>
 :root{--panel:white;--line:#e2deee;--ink:#241e39;--accent:#6340a6;--soft:#f5f2fc}
@@ -836,6 +836,8 @@ main:has(.role12)>:is(nav,.guide99,#steps){display:none!important}
 #browse28>details.card small{display:block;margin:8px 0;line-height:1.65}
 #browse28>details.card summary{font-size:15px}
 @media(max-width:370px){#screen .result13{font-size:13px}.query13 input{font-size:16px}#tools74 #open13{font-size:13px;padding-inline:7px}}
+</style><style>.room16{max-width:580px;margin:auto;padding:4px 0 36px;overflow-wrap:anywhere}.title16{margin:15px 0;border-radius:21px;padding:20px;background:linear-gradient(120deg,#211939,#6846a2);color:white}.title16 small{color:#ffe7ad}.title16 h2{margin:6px 0;color:white;font-size:23px}.title16 span{font-size:14px}.room16 .wide,.room16 .primary,.form16 button{margin:7px 0;min-height:46px}.room16 .primary{width:100%}.room16 .line button{font-size:14px}.msg16{margin:10px 0;width:fit-content;max-width:88%;border-radius:4px 18px 18px;padding:12px 16px;background:var(--panel);border:1px solid var(--line);white-space:pre-line}.msg16.mine16{margin-left:auto;background:var(--soft);border-radius:18px 4px 18px 18px}.confirmed16{background:#e2f6ef;color:#12584c;padding:15px;border-radius:16px}.confirmed16 p{color:inherit}.option16,.write16{display:flex;align-items:end;gap:6px;margin:12px 0}.option16 label{flex:1;min-width:0;font-size:14px}.room16 input{min-width:0;width:100%;font:inherit;font-size:16px;min-height:46px;color:var(--ink);background:var(--panel);padding:8px;border-radius:12px;border:1px solid var(--line);box-sizing:border-box}.option16 button,.write16 button{flex:none;margin:0;padding:10px}.slot16,.event16{display:flex;width:100%;padding:13px;text-align:left;align-items:center;justify-content:space-between;margin:8px 0;color:var(--accent);gap:8px;flex-wrap:wrap}.event16 b{display:block;color:var(--ink);overflow-wrap:anywhere}.agenda16 h3{margin:9px 0}.switch16{border-top:1px solid var(--line);padding:14px 0 3px}.switch16 button{color:var(--accent);background:var(--soft)}#err16{font-weight:700;color:#b63a58}.room16 h2{font-size:20px}#nav28 button[data-tab=matches]{font-size:10px;white-space:normal;line-height:1.25}
+@media(max-width:410px){.option16{flex-wrap:wrap}.option16 label{flex:1 1 130px}.option16 label:first-child{flex-basis:100%}}
 </style></head><body>
 <dialog tabindex="-1" id="intro430" aria-labelledby="hello430"><div class="night430"><small class="logo90">☾ ヨルミー</small><h2 id="hello430" autofocus tabindex="-1">私らしい夜、<br>見つかる。</h2><svg class="sky55" aria-hidden="true" viewBox="0 0 440 248" preserveAspectRatio="xMidYMax slice"><defs>
 <linearGradient id="sky55" x2="0.2" y2="1"><stop stop-color="#131433"/><stop offset=".48" stop-color="#433779"/><stop offset=".76" stop-color="#aa688d"/><stop offset=".95" stop-color="#ffb683"/></linearGradient>
@@ -848,7 +850,7 @@ main:has(.role12)>:is(nav,.guide99,#steps){display:none!important}
 <label>使いやすさ<select id="rating"><option value="">選んでください</option><option>5 とても使いやすい</option><option>4 使いやすい</option><option>3 普通</option><option>2 少し難しい</option><option>1 難しい</option></select></label>
 <label>どこで迷った？（任意）<select id="lost90"><option value="">選択なし</option><option>迷わなかった</option><option>入口・求人探し</option><option>プロフィール・公開範囲</option><option>スカウト受信</option><option>保存したお店・候補の探し方</option><option>スカウト作成</option><option>求職者役と店舗役の切り替え</option><option>採用管理・面接</option><option>給与・条件比較</option><option>その他</option></select></label><label>最初に迷った操作・よかった点<textarea id="memo" rows="3" maxlength="400" placeholder="例　写真が誰に見えるか確認するときに迷った"></textarea></label>
 <label class="tick80"><input type="checkbox" id="include80">操作回数も感想に含める（名前・金額は含みません）</label><button class="primary" onclick="copy69()">感想をコピー</button><button class="wide" onclick="export70()">感想をファイルに保存</button><div id="status" role="status"></div><textarea id="output" aria-label="共有用の感想" rows="5" readonly style="display:none"></textarea></details>
-<button class="wide" onclick="recap100()">今回の体験を振り返る</button><footer><button id="public100" hidden onclick="share100()">友達に公開URLを紹介する</button>ヨルミー 15.0 ／ 友達向け体験版<br>プロフィール・会話・メモ・保存した求人・履歴は再読み込みや「最初から」で消えます。<br>すべて架空のデータです。応募・送信・予約は行われません。</footer></main><nav id="nav28" aria-label="求職者メニュー"><button data-tab="browse" onclick="backJobs12()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20l-5-5M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0"/></svg>探す</button><button data-tab="fav" onclick="savedJobs500()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C-7 9 6-1 12 7c6-8 19 2 0 14Z"/></svg>保存</button><button data-tab="matches" onclick="show(0);tab28('matches')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H9l-6 4Z"/></svg>チャット</button><button data-tab="scout" onclick="invites70()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5h20v14H2ZM2 5l10 8L22 5"/></svg>スカウト</button><button data-tab="profile" onclick="show(0);tab28('profile')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21a8 7 0 0 1 16 0M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>マイページ</button></nav>
+<button class="wide" onclick="recap100()">今回の体験を振り返る</button><footer><button id="public100" hidden onclick="share100()">友達に公開URLを紹介する</button>ヨルミー 16.0 ／ 友達向け体験版<br>プロフィール・会話・メモ・保存した求人・履歴は再読み込みや「最初から」で消えます。<br>すべて架空のデータです。応募・送信・予約は行われません。</footer></main><nav id="nav28" aria-label="求職者メニュー"><button data-tab="browse" onclick="backJobs12()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20l-5-5M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0"/></svg>探す</button><button data-tab="fav" onclick="savedJobs500()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C-7 9 6-1 12 7c6-8 19 2 0 14Z"/></svg>保存</button><button data-tab="matches" onclick="show(0);tab28('matches')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H9l-6 4Z"/></svg>チャット・予定</button><button data-tab="scout" onclick="invites70()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5h20v14H2ZM2 5l10 8L22 5"/></svg>スカウト</button><button data-tab="profile" onclick="show(0);tab28('profile')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21a8 7 0 0 1 16 0M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>マイページ</button></nav>
 <div id="head29"><b class="logo90">☾ ヨルミー</b><span id="branch12"></span><button id="help440" aria-label="スカウトの使い方" onclick="tips12()">？</button><button onclick="filter29()">絞り込み</button></div><nav id="nav29" aria-label="店舗メニュー"><button onclick="deckStart190()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20l-5-5M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0"/></svg>探す</button><button onclick="swiping170=false;store69(0);start100(true)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21a8 7 0 0 1 16 0M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>採用管理</button><button onclick="shortlist12()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H18V21L12 17L6 21Z"/></svg>保存</button><button onclick="meeting12()"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4ZM4 10h16M8 2v4m8-4v4"/></svg>面接</button><button onclick="hub29('管理')"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18M8 4v4m8 2v4M8 16v4"/></svg>メニュー</button></nav><dialog id="filters13" aria-label="求人を絞り込む"></dialog><dialog id="detail79" aria-label="体験メニュー"><div class="line top79"><b class="logo90">☾ ヨルミー</b><button onclick="modal79().close()">閉じる ×</button></div><div id="inner79"></div></dialog><script>
 const el=id=>document.getElementById(id),yen=n=>n.toLocaleString('ja-JP')+'円',s={hours:5}
 const shops=[
@@ -1132,13 +1134,13 @@ function shortlist12(){
 }
 function action12(i){
  const h=hires89[branch][i]
- return h.invite?({'相談中':'別日を提案','条件提示待ち':'条件を提示','再相談':'条件を見直す','承諾':'合意内容を見る','辞退':'結果を見る'}[h.stage]||'返答を体験'):'スカウトを作る'
+ return h.invite?({'相談中':'日時を提案','登録待ち':'予定を登録','日程返答待ち':'チャットを見る','面接確定':'予定を確認','条件提示待ち':'条件を提示','再相談':'条件を見直す','承諾':'合意内容を見る','辞退':'結果を見る'}[h.stage]||'返答を体験'):'スカウトを作る'
 }
 function meeting12(){
  swiping170=false;store69(0);tab90('dates')
 }
 function tips12(){
- open79(`<h2>スカウトの流れ</h2><p>写真の左右をタップして切り替え、名前を押して希望や経験を確認できます。</p><p>右にスワイプすると保存。左で見送り、「戻す」で取り消せます。</p><p>「スカウトを作る」で条件を入力。模擬送信後は候補者役で日程を選び、店舗役で条件を提示します。</p><button class="wide" onclick="modal79().close()">候補に戻る</button>`)
+ open79(`<h2>スカウトの流れ</h2><p>写真の左右をタップして切り替え、名前を押して希望や経験を確認できます。</p><p>右にスワイプすると保存。左で見送り、「戻す」で取り消せます。</p><p>「スカウトを作る」で条件を入力。マッチしたら店舗が候補日時を提案し、合意した日時を登録します。</p><button class="wide" onclick="modal79().close()">候補に戻る</button>`)
 }
 
 const meta13=[
@@ -1149,9 +1151,9 @@ meta13.push(...[["新宿三丁目駅", "あかりざか しんじゅくさんち
 const walk14=[5,4,6,4,6,3,4,5,4,7,3,5,2,6,3,2,5,6]
 const type14=i=>['チーム重視','落ち着いた','にぎやか'].indexOf(shops[i][3])
 meta13.forEach((m,i)=>{if(walk14[i]<=5&&!m.includes('駅近'))m.push('駅近')})
-const cats13=['エリア','業種','こだわり条件','面接に行ける曜日','希望時給','勤務日数','お店の雰囲気','駅から徒歩']
-const sets13=[[...new Set(shops.map(a=>a[1]))],[...new Set(shops.map(a=>a[2]))],[...new Set(meta13.flatMap(m=>m.slice(2)))],dayChoices13(),[2000,2500,3000,3500,4000,4500,5000,6000].map(n=>n.toLocaleString('ja-JP')+'円以上'),[1,2,3,4,5].map(n=>'週'+n+'日'),[...new Set(shops.map(a=>a[3]))],['3分以内','5分以内','7分以内']]
-function dayChoices13(){return ['火曜','木曜','土曜']}
+const cats13=['エリア','業種','こだわり条件','','希望時給','勤務日数','お店の雰囲気','駅から徒歩']
+const sets13=[[...new Set(shops.map(a=>a[1]))],[...new Set(shops.map(a=>a[2]))],[...new Set(meta13.flatMap(m=>m.slice(2)))],[],[2000,2500,3000,3500,4000,4500,5000,6000].map(n=>n.toLocaleString('ja-JP')+'円以上'),[1,2,3,4,5].map(n=>'週'+n+'日'),[...new Set(shops.map(a=>a[3]))],['3分以内','5分以内','7分以内']]
+
 function fresh13(){return {q:'',p:cats13.map(()=>[])}}
 let compact14=true
 function mode14(){
@@ -1194,8 +1196,8 @@ let live13=fresh13(),edit13
 function norm13(v){return v.normalize('NFKC').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/,/g,'')}
 function matches13(i,f){
  const a=shops[i],m=meta13[i],p=f.p
- const words=norm13([a[0],a[1],a[2],a[3],a[4]+'円',...m,'徒歩'+walk14[i]+'分',...info79[i].slice(0,4),...slots80[i].map(k=>times[k]),'東京都 東京'].join(' '))
- return !hidden99.has(i)&&f.q.trim().split(/[\s　]+/).every(q=>words.includes(norm13(q)))&&(!p[0].length||p[0].includes(a[1]))&&(!p[1].length||p[1].includes(a[2]))&&p[2].every(t=>m.includes(t))&&(!p[3].length||p[3].some(t=>slots80[i].includes(day80.indexOf(t))))&&(!p[4].length||a[4]>=parseInt(p[4][0].replaceAll(',','')))&&(!p[5].length||a[6]<=+p[5][0][1])&&(!p[6].length||p[6].includes(a[3]))&&(!p[7].length||walk14[i]<=parseInt(p[7][0]))
+ const words=norm13([a[0],a[1],a[2],a[3],a[4]+'円',...m,'徒歩'+walk14[i]+'分',...info79[i].slice(0,4),'東京都 東京'].join(' '))
+ return !hidden99.has(i)&&f.q.trim().split(/[\s　]+/).every(q=>words.includes(norm13(q)))&&(!p[0].length||p[0].includes(a[1]))&&(!p[1].length||p[1].includes(a[2]))&&p[2].every(t=>m.includes(t))&&(!p[4].length||a[4]>=parseInt(p[4][0].replaceAll(',','')))&&(!p[5].length||a[6]<=+p[5][0][1])&&(!p[6].length||p[6].includes(a[3]))&&(!p[7].length||walk14[i]<=parseInt(p[7][0]))
 }
 function total13(f){return shops.filter((a,i)=>matches13(i,f)).length}
 function pill13(g,j,on){return `<button type="button" data-g="${g}" data-j="${j}" aria-pressed="${on}" onclick="toggle13(${g},${j})">${sets13[g][j]}</button>`}
@@ -1206,7 +1208,7 @@ function filters13(){
  <div class="scroll13"><label>キーワード<input type="search" id="query13" placeholder="例　新宿 日払い" maxlength="80" oninput="edit13.q=this.value;update13()"></label>
  <small>スペースで区切ると、すべてのキーワードを含む求人を探せます。</small>
  <button class="preset15" onclick="preset15()">希望条件を使う　›<small>週${days}日・時給${yen(wage)}以上・${mood}</small></button>
- ${[0,1,4,5,2,6,7,3].map(g=>`<h3>${cats13[g]}</h3><small>${['複数選択可','複数選択可','選んだ条件をすべて満たすお店を表示します。','選んだ曜日のどれかで面接できるお店を表示します。','希望する最低時給を選んでください。','週に何日働けますか？','複数選択可','最寄り駅からお店までの時間です。'][g]}</small><div class="pills13">${sets13[g].map((t,j)=>pill13(g,j,edit13.p[g].includes(t))).join('')}</div>`).join('')}
+ ${[0,1,4,5,2,6,7].map(g=>`<h3>${cats13[g]}</h3><small>${['複数選択可','複数選択可','選んだ条件をすべて満たすお店を表示します。','','希望する最低時給を選んでください。','週に何日働けますか？','複数選択可','最寄り駅からお店までの時間です。'][g]}</small><div class="pills13">${sets13[g].map((t,j)=>pill13(g,j,edit13.p[g].includes(t))).join('')}</div>`).join('')}
 </div>
  <div class="bottom13"><div id="help13"></div><button class="primary" id="apply13" onclick="apply13()" aria-live="polite"></button></div>`
  el('query13').value=edit13.q;update13();d.showModal()
@@ -1249,7 +1251,7 @@ function render74(list){
  const subset=list.filter(x=>matches13(x.i,live13)&&(!only||saved.has(x.i)))
  el('total74').textContent='求人 '+subset.length+'件'
  const chips=chips13(live13).filter(x=>x[0]>=0)
- el('tags13').innerHTML=chips.map(([g,j,t])=>`<button onclick="drop13(${g},${j})">${g===7?"徒歩":g===4?"時給":g===3?"面接・":""}${t} ×</button>`).join('')+(chips.length||live13.q?'<button onclick="relax80()">すべてクリア</button>':'')
+ el('tags13').innerHTML=chips.map(([g,j,t])=>`<button onclick="drop13(${g},${j})">${g===7?"徒歩":g===4?"時給":""}${t} ×</button>`).join('')+(chips.length||live13.q?'<button onclick="relax80()">すべてクリア</button>':'')
  el('open13').textContent='絞り込み'+(chips.length?' ('+chips.length+')':'')
  return subset.sort((x,y)=>(order==='駅に近い順'?walk14[x.i]-walk14[y.i]:order==='時給が高い順'?y.a[4]-x.a[4]:order==='歩合率が高い順'?y.a[5]-x.a[5]:0)||y.p-x.p||x.i-y.i)
 }
@@ -1267,7 +1269,7 @@ function job13({a,i,p,checks}){
  <div class="content13"><div class="line"><strong>時給 ${yen(a[4])}</strong><button class="save74" onclick="save74(${i},this)"></button></div>
  <div>週${a[6]}日〜　歩合 ${a[5]}%　・　${m[0]} 徒歩${walk14[i]}分</div>
  <p class="story14">${info79[i][0]}　・　${a[3]}</p><div class="labels13">${features.map(t=>`<span class="${live13.p[2].includes(t)?'hit13':''}">${t}</span>`).join('')}</div>
- <details><summary>面接枠　${slots80[i].map(k=>times[k]).join(' ／ ')}</summary><p>${info79[i][2]} ・ ${a[3]}</p><p>${features.join("・")}</p>${explain140(i,checks)}<button class="primary" onclick="ask12(${i})">${inbox89[i].active?'チャットを開く':'マッチして質問する'}</button></details>
+ <details><summary>営業時間と働き方</summary><p>${info79[i][2]} ・ ${a[3]}</p><p>${features.join("・")}</p>${explain140(i,checks)}<button class="primary" onclick="ask12(${i})">${inbox89[i].active?'チャットを開く':'マッチして質問する'}</button></details>
  <div class="two12"><button class="shortcut10" onclick="compare80(true,${i})">給与を比較</button><button class="go12" onclick="detail79(${i})">お店の詳細 →</button></div></div></article>`
 }
 function profile13(){
@@ -1575,7 +1577,7 @@ function scout170(a,c){
  <label>声をかける理由<select id="why170">${options([pitch600[candidate],'希望する働き方について詳しく伺いたいです。','接客経験を活かせる働き方を相談したいです。','研修の進め方についてご説明したいです。','給与の計算方法をご説明したいです。'],'希望する働き方について詳しく伺いたいです。')}</select></label>
  <section id="gap10" aria-live="polite"></section><p id="preview170" class="note" aria-live="polite"></p><p id="warn170"></p></div>
  <small>ボタンで模擬送信し、候補者側に切り替えます。外部送信なし。</small>
- <p class="tip11">送信後は候補者役で面接日を選びます。実際の送信はありません。</p><div class="choices"><button onclick="send170(0)">模擬送信して候補者役へ →</button><button onclick="send170(1)">条件の相談を提案して模擬送信</button></div>`
+ <p class="tip11">送信後は候補者役でスカウトを確認します。実際の送信はありません。</p><div class="choices"><button onclick="send170(0)">模擬送信して候補者役へ →</button><button onclick="send170(1)">条件の相談を提案して模擬送信</button></div>`
 }
 function refresh170(){
  const c=people[candidate],a=shops[branch]
@@ -1678,7 +1680,6 @@ function calc170(){
 }
 
 const people=[['アオ',3,2500,'未経験','研修について聞きたいです。'],['ユウ',4,3500,'経験あり','給与の計算方法を確認したいです。'],['リン',2,3000,'未経験','授業の後に働きたいです。']]
-const times=['火曜 18:00','木曜 20:00','土曜 19:00']
 let interview,invitation
 function store69(step){if(step===0){boardTab90='todo';sort89='すべて'}document.body.classList.remove("home28","deck29","empty29");swiping170=false;
  mode69(true)
@@ -1687,7 +1688,7 @@ function store69(step){if(step===0){boardTab90='todo';sort89='すべて'}documen
  const back='<button onclick="store69(0)">← 候補に戻る</button>'
  const bio=x=>`<h2>${x[0]}さん</h2><p>週${x[1]}日希望　／　${yen(x[2])}以上</p><p>${x[3]}　・　${x[4]}</p><span class="pill">${match(x)?'日数と時給が一致':[x[1]<a[6]?'日数':'',x[2]>a[4]?'時給':''].filter(Boolean).join('・')+'を要相談'}</span>`
  let html=''
- if(step===0)html=`<div class="hero storeHero230"><small class="logo90">☾ ヨルミー</small><h1>お店に合う人を探そう。</h1><p>架空の候補者にスカウトを送り、面接後の条件を提示してみよう。</p><button class="jump100" onclick="start100(true)">採用管理を開く　→</button><button class="jump100" onclick="pitch80()">90秒で条件交渉</button><button class="jump100" onclick="deckStart190()">スワイプで探す</button></div><div class="card"><label>担当店舗<select onchange="branch=+this.value;sort89='すべて';store69(0)">${shops.map((x,i)=>'<option value="'+i+'" '+(branch===i?'selected':'')+'>'+x[0]+' ／ '+x[1]+'</option>').join('')}</select></label><p>時給 ${yen(a[4])}　週${a[6]}日〜　バック ${a[5]}％</p><b>候補者3人のうち、時給・勤務日数が合う人は ${people.filter(match).length}人</b></div>`+people.map((x,i)=>`<article class="card" data-person="${i}">${profile170(i)}<div class="bar170"><button class="primary" onclick="resume89(${i})">${hires89[branch][i].invite?"対応を再開":"スカウト条件を作る"} →</button><button class="keep170" onclick="pick170(${i},!pool170[branch].has(${i}));draw170()">候補に保存</button></div></article>`).join('')
+ if(step===0)html=`<div class="hero storeHero230"><small class="logo90">☾ ヨルミー</small><h1>お店に合う人を探そう。</h1><p>架空の候補者にスカウトを送り、面接後の条件を提示してみよう。</p><button class="jump100" onclick="start100(true)">採用管理を開く　→</button><button class="jump100" onclick="meeting12()">面接予定・日程調整</button><button class="jump100" onclick="pitch80()">90秒で条件交渉</button><button class="jump100" onclick="deckStart190()">スワイプで探す</button></div><div class="card"><label>担当店舗<select onchange="branch=+this.value;sort89='すべて';store69(0)">${shops.map((x,i)=>'<option value="'+i+'" '+(branch===i?'selected':'')+'>'+x[0]+' ／ '+x[1]+'</option>').join('')}</select></label><p>時給 ${yen(a[4])}　週${a[6]}日〜　バック ${a[5]}％</p><b>候補者3人のうち、時給・勤務日数が合う人は ${people.filter(match).length}人</b></div>`+people.map((x,i)=>`<article class="card" data-person="${i}">${profile170(i)}<div class="bar170"><button class="primary" onclick="resume89(${i})">${hires89[branch][i].invite?"対応を再開":"スカウト条件を作る"} →</button><button class="keep170" onclick="pick170(${i},!pool170[branch].has(${i}));draw170()">候補に保存</button></div></article>`).join('')
  if(step===1)html=`<div class="role12"><b>店舗役でスカウトを作成</b><button onclick="store69(0);deckStart190()">候補に戻る</button></div><div class="card"><b>${a[0]} ／ 模擬スカウト</b>${bio(c)}${scout170(a,c)}</div>`
  if(step===2)return applicant80()
  if(step===3)html=`<div class="role12"><b>店舗役で条件を提示</b><button onclick="store69(0);start100(true)">採用管理へ</button></div><div class="card"><span class="pill">模擬面接済み　${interview}</span><h2>${a[0]} → ${c[0]}さん</h2><p>掲載時給 ${yen(a[4])} ／ 週${a[6]}日〜</p><p>希望時給 ${yen(c[2])}以上 ／ 週${c[1]}日</p><label>提示する時給<select id="rate69">${options([...new Set([a[4],a[7],c[2]])],a[7],'円')}</select></label><label>勤務日数（週）<select id="days69">${options([1,2,3,4,5].filter(x=>x>=a[6]),Math.max(a[6],c[1]),'日')}</select></label>${form80()}<p class="note" id="diff170"></p><button class="primary" onclick="result69()">条件を提示し、求職者側で確認 →</button><div id="decision" role="status"></div></div>`
@@ -1711,7 +1712,7 @@ async function copy69(fileOnly=false){
  const r=el('rating').value,m=el('memo').value.trim(),out=el('output')
  if(contact99(m)){el('status').textContent='連絡先やURLを削除してください。';return}
  if(!r){el('status').textContent='使いやすさを選んでください。';return}
- out.value='ヨルミー v15.0 ／ '+(el('side100').value||(owner?'店舗':'求職者'))+'体験\n使いやすさ　'+r+(el('again100').value?'\n再利用　'+el('again100').value:'')+(m?'\n感想　'+m:'')
+ out.value='ヨルミー v16.0 ／ '+(el('side100').value||(owner?'店舗':'求職者'))+'体験\n使いやすさ　'+r+(el('again100').value?'\n再利用　'+el('again100').value:'')+(m?'\n感想　'+m:'')
  if(el('lost90').value)out.value+='\n迷ったところ　'+el('lost90').value
  if(el('include80').checked)out.value+='\n'+record80()
  out.style.display='block'
@@ -1866,7 +1867,7 @@ function chats89(){
  if(!list.length)return ''
  return `<section class="card hub89"><div class="line"><h2>マッチしたお店</h2><span class="pill">${list.length}件</span></div>`+list.map(({v,i})=>`<div class="thread89">
  <button class="entry89" onclick="selected=${i};show(1)"><span class="avatar89 s${i}0"></span><span><b>${shops[i][0]}</b><small>${v.draft?'下書きあり':threads[i].length?threads[i].length+'件の質問':'会話を始める'}　›</small></span></button>
- ${v.time?`<button class="pill next89" onclick="selected=${i};show(3)">${v.time+' ／ '+(v.choice||'条件を確認')} ›</button>`:''}</div>`).join('')+'</section>'
+ ${v.meet?.done?`<button class="pill next89" onclick="selected=${i};show(3)">${v.time+' ／ '+(v.choice||'条件を確認')} ›</button>`:''}</div>`).join('')+'</section>'
 }
 function compose89(){
  const v=active89(),box=el('reply')
@@ -1876,7 +1877,7 @@ function compose89(){
  input.value=v.draft
  input.oninput=()=>{el('writerWarn99').textContent='';v.draft=input.value;el('len89').textContent=input.value.length+' / 160';el('send89').disabled=!input.value.trim()}
  input.oninput()
- if(v.time)el('screen').querySelector('.primary').insertAdjacentHTML('beforebegin',`<button class="wide" onclick="show(3)">${v.time} ／ ${v.choice||'提示条件を確認'} →</button>`)
+ if(v.meet?.done)el('screen').querySelector('.primary').insertAdjacentHTML('beforebegin',`<button class="wide" onclick="show(3)">${v.time} ／ ${v.choice||'提示条件を確認'} →</button>`)
 }
 function send89(){
  const v=active89(),txt=v.draft.trim()
@@ -1886,17 +1887,10 @@ function send89(){
  el('draft89').value='';el('draft89').oninput()
  reply74(key,txt)
 }
-function choose89(t){
- const v=active89()
- if(v.time!==t)v.choice=''
- if(!v.time)v.days=days
- v.time=t
- show(3)
-}
 function decision89(x){
  const v=active89()
  if(x!==undefined)v.choice=x
- el('decision89').innerHTML=`<h3>条件への回答（練習）</h3><div class="q">${['承諾','再相談','辞退'].map(t=>`<button aria-pressed="${v.choice===t}" onclick="decision89('${t}')">${t}</button>`).join('')}</div><p role="status">${v.choice?'模擬回答　'+v.choice+'。後から変更できます。':'実際の契約や送信はありません。'}</p><button class="wide" onclick="show(1)">会話に戻る</button><button class="wide" onclick="show(2)">模擬面接の日時を変更</button>`
+ el('decision89').innerHTML=`<h3>条件への回答（練習）</h3><div class="q">${['承諾','再相談','辞退'].map(t=>`<button aria-pressed="${v.choice===t}" onclick="decision89('${t}')">${t}</button>`).join('')}</div><p role="status">${v.choice?'模擬回答　'+v.choice+'。後から変更できます。':'実際の契約や送信はありません。'}</p><button class="wide" onclick="show(1)">会話に戻る</button><button class="wide" onclick="show(2)">面接のやりとりを見る</button>`
 }
 function hiring89(){return hires89[branch][candidate]}
 function saveStage89(n){
@@ -1907,29 +1901,31 @@ function saveStage89(n){
  else Object.assign(h,{stage:n.split(' ')[0],rate:+el('rate69').value,days:+el('days69').value})
 }
 function board89(){
- const rows=hires89[branch].map((h,i)=>({h,i})),todo=['相談中','条件提示待ち','再相談'],wait=['返事待ち','回答待ち']
+ const rows=hires89[branch].map((h,i)=>({h,i})),todo=['相談中','登録待ち','条件提示待ち','再相談'],wait=['返事待ち','回答待ち','日程返答待ち']
  const count=a=>rows.filter(({h})=>a.includes(h.stage)).length
  const sent=rows.filter(({h})=>h.invite).length,booked=rows.filter(({h})=>h.time).length,yes=count(['承諾'])
- const titles={'相談中':'別の面接日を希望','条件提示待ち':'面接後の条件を入力','再相談':'条件の再相談','返事待ち':'招待への返事待ち','回答待ち':'条件への回答待ち','承諾':'条件を承諾','辞退':'辞退','未送信':'未送信'}
- const acts={'相談中':'別日を提案','条件提示待ち':'条件を提示','再相談':'条件を見直す','返事待ち':'候補者役で招待を見る','回答待ち':'候補者役で回答する','承諾':'合意した内容を見る','辞退':'内容を確認','未送信':'スカウトを作る'}
+ const titles={'相談中':'面接日を相談中','登録待ち':'日程合意・未登録','日程返答待ち':'日時を提案済み','面接確定':'面接確定','条件提示待ち':'面接後の条件を入力','再相談':'条件の再相談','返事待ち':'招待への返事待ち','回答待ち':'条件への回答待ち','承諾':'条件を承諾','辞退':'辞退','未送信':'未送信'}
+ const acts={'相談中':'日時を提案','登録待ち':'予定を登録','日程返答待ち':'チャットを見る','面接確定':'予定を確認','条件提示待ち':'条件を提示','再相談':'条件を見直す','返事待ち':'候補者役で招待を見る','回答待ち':'候補者役で回答する','承諾':'合意した内容を見る','辞退':'内容を確認','未送信':'スカウトを作る'}
  const mode=boardTab90,chosen=mode==='todo'?rows.filter(({h})=>todo.includes(h.stage)):mode==='all'?rows.filter(({h})=>sort89==='すべて'||(sort89==='返答待ち'?wait.includes(h.stage):sort89===h.stage)):[]
  const card=({h,i})=>`<div class="case89 sheet90"><div class="line"><b>${people[i][0]}さん</b><span class="pill">${titles[h.stage]}</span></div>
- <p>${h.stage==='再相談'?'確認希望　'+safety89(h.log.at(-1).ask):h.time?'面接枠　'+h.time:'希望　週'+people[i][1]+'日・'+yen(people[i][2])+'以上'}</p>
+ <p>${h.stage==='再相談'?'確認希望　'+safety89(h.log.at(-1).ask):h.time?'面接　'+h.time:'希望　週'+people[i][1]+'日・'+yen(people[i][2])+'以上'}</p>
  ${h.rate?'<small>前回の提示　'+yen(h.rate)+'・週'+h.days+'日・歩合'+h.log.at(-1).pct+'%</small>':''}
  <button class="${todo.includes(h.stage)?'primary':'wide'}" onclick="resume89(${i})">${acts[h.stage]} →</button>
  <details><summary>担当メモ${h.memo?'（記入済み）':''}</summary><textarea aria-label="担当メモ" placeholder="架空の内容のみ" maxlength="180" rows="2" oninput="hires89[branch][${i}].memo=this.value;this.closest('details').querySelector('summary').textContent=this.value?'担当メモ（記入済み）':'担当メモ'">${safety89(h.memo)}</textarea></details></div>`
- const timeline=times.map(t=>{const p=rows.find(({h})=>h.time===t);return `<div class="row90"><b>${t}</b>${p?`<button onclick="resume89(${p.i})">${people[p.i][0]}さん ・ ${titles[p.h.stage]} ›</button>`:'空き'}</div>`}).join('')
- const stats=[['招待した人数',sent],['面接日時を選んだ人数',booked],['条件を提示した人数',rows.filter(({h})=>h.log?.length).length],['条件を承諾した人数',yes]]
- el('board89').innerHTML=`<div class="line"><h2>採用管理</h2><small>${shops[branch][0]}</small>${help11('採用管理','要対応には日程の相談、条件提示、再相談を表示します。面接枠には模擬面接済みの人も含まれます。返答待ちから候補者役で再開できます。')}
- <div class="brief11">${mode==='todo'?(chosen.length?'次の対応　'+people[chosen[0].i][0]+'さん ／ '+acts[chosen[0].h.stage]:count(wait)?'候補者からの返答を待っています':'今すぐ対応することはありません'):mode==='all'?'候補ごとに続きから再開できます':mode==='dates'?'面接枠を選んだ候補を確認':'この店舗での体験を振り返る'}</div>
- <div class="metrics90">${[['todo','要対応',count(todo)],['dates','面接枠確定',booked],['all','返答待ち',count(wait)]].map(([k,t,n])=>`<button onclick="tab90('${k}','${k==='all'?'返答待ち':'すべて'}')"><small>${t}</small><b>${n}<small> 人</small></b></button>`).join('')}</div>
- <div class="tabs90">${[['todo','要対応'],['all','候補一覧'],['dates','面接枠'],['stats','採用分析']].map(([k,t])=>`<button aria-pressed="${mode===k}" onclick="tab90('${k}')">${t}</button>`).join('')}</div>
- ${mode==='dates'?'<h3>次週の面接枠</h3><p>模擬面接済みの人も含みます。</p>'+timeline:
+ const timeline=agenda16(true,branch),guest=inbox89[branch].meet,extra=guest&&!guest.done&&(guest.agreed||!guest.slots.length&&!guest.fixed)?1:0
+ const confirmed=keys16().filter(k=>Math.floor(k/4)===branch&&meet16(k).fixed&&!meet16(k).done).length
+ const stats=[['招待した人数',sent],['面接日時を登録した人数',booked],['条件を提示した人数',rows.filter(({h})=>h.log?.length).length],['条件を承諾した人数',yes]]
+ el('board89').innerHTML=`<div class="line"><h2>採用管理</h2><small>${shops[branch][0]}</small>${help11('採用管理','要対応には日程の相談、条件提示、再相談を表示します。面接予定では調整中の候補や登録済みの予定を確認できます。返答待ちから候補者役で再開できます。')}
+ <div class="brief11">${mode==='todo'&&extra?'マッチした求職者と日程を調整してください':mode==='todo'?(chosen.length?'次の対応　'+people[chosen[0].i][0]+'さん ／ '+acts[chosen[0].h.stage]:count(wait)?'候補者からの返答を待っています':'今すぐ対応することはありません'):mode==='all'?'候補ごとに続きから再開できます':mode==='dates'?'登録済みの予定と調整中のチャットを確認できます':'この店舗での体験を振り返る'}</div>
+ <div class="metrics90">${[['todo','要対応',count(todo)+extra],['dates','面接予定',confirmed],['all','返答待ち',count(wait)]].map(([k,t,n])=>`<button onclick="tab90('${k}','${k==='all'?'返答待ち':'すべて'}')"><small>${t}</small><b>${n}<small> 人</small></b></button>`).join('')}</div>
+ <div class="tabs90">${[['todo','要対応'],['all','候補一覧'],['dates','面接予定'],['stats','採用分析']].map(([k,t])=>`<button aria-pressed="${mode===k}" onclick="tab90('${k}')">${t}</button>`).join('')}</div>
+ ${mode==='dates'?timeline:
  mode==='stats'?`<div class="line"><h3>今回のスカウト</h3><button aria-label="集計方法" onclick="el('hint90').hidden=!el('hint90').hidden;this.setAttribute('aria-expanded',!el('hint90').hidden)" aria-expanded="false">？</button></div>
  <p id="hint90" class="tip11" hidden>選択中の店舗から招待した候補を1人ずつ集計。再提示は重複して数えません。求職者側の別シナリオは含みません。</p>
  ${sent?stats.map(([t,n])=>`<div class="row90">${t}<b>${n}人</b></div><div class="bar90"><div style="width:${n/sent*100}%"></div></div>`).join('')+'<h3>招待した'+sent+'人のうち'+yes+'人が条件を承諾</h3>':'<p>まだ招待していません。候補一覧から1人選んでみましょう。</p><button onclick="tab90(\'all\')">候補一覧へ</button>'}`:
  `${mode==='all'?`<label>選考状況<select onchange="tab90('all',this.value)">${['すべて','返答待ち',...Object.keys(titles)].map(k=>`<option value="${k}" ${sort89===k?'selected':''}>${titles[k]||k}</option>`).join('')}</select></label>`:''}
- ${chosen.map(card).join('')||`<div class="sheet90"><b>${mode==='todo'?(count(wait)?'候補者役で続けてみよう':'候補を選んでスカウトを作ろう'):'この条件の候補はいません'}</b>
+ ${mode==='todo'&&extra?`<button class="event16" onclick="room16(${branch*4},true)">${safety89(name16(branch*4))}さん ／ ${status16(guest)} ›</button>`:''}
+ ${chosen.map(card).join('')||(mode==='todo'&&extra?' ': '')||`<div class="sheet90"><b>${mode==='todo'?(count(wait)?'候補者役で続けてみよう':'候補を選んでスカウトを作ろう'):'この条件の候補はいません'}</b>
  <button class="wide" onclick="tab90('all','${mode==='todo'&&count(wait)?'返答待ち':'すべて'}')">${mode==='todo'&&count(wait)?'返答待ちを見る':'候補をすべて見る'} →</button></div>`}`}
  ${pool170[branch].size?'<button class="wide" onclick="openCompare170()">保存した候補を比較・スカウト（'+pool170[branch].size+'人）</button>':''}<div class="foot11"><button onclick="deckStart190()">候補を探す</button><button onclick="store69(0)">店舗トップへ</button></div>`
 }
@@ -1947,9 +1943,9 @@ function recap100(){
  const matched=inbox89.filter(v=>v.active),offers=hires89.flat().filter(h=>h.rate)
  const stats=owner?[
  ['スカウト',hires89.flat().filter(h=>h.invite).length],
- ['模擬面接',hires89.flat().filter(h=>h.time).length],
+ ['模擬面接',hires89.flat().filter(h=>h.meet?.done).length],
  ['条件提示',offers.length]
- ]:[['保存',saved.size],['マッチ',matched.length],['模擬面接',matched.filter(v=>v.time).length]]
+ ]:[['保存',saved.size],['マッチ',matched.length],['模擬面接',matched.filter(v=>v.meet?.done).length]]
  const results=owner?hires89.flatMap((row,i)=>row.flatMap((v,j)=>v.rate?[[shops[i][0]+' ／ '+people[j][0]+'さん',v.stage,yen(v.rate)+'・週'+v.days+'日']]:[])):inbox89.flatMap((v,i)=>v.time?[[shops[i][0],v.choice||'未回答',v.time+' ／ '+yen(shops[i][7])]]:[])
  open79(`<div class="banner100"><small class="logo90">☾ ヨルミー</small><h2>${owner?'店舗':'求職者'}体験のまとめ</h2><div class="recap100">${stats.map(([k,v])=>'<div><b>'+v+'</b>'+k+'</div>').join('')}</div></div>
  <h3>${owner?'候補者の回答状況':'面接と条件への回答'}</h3>
@@ -1959,7 +1955,7 @@ function recap100(){
  <button class="wide" id="switch100" onclick="modal79().close();owner?show(0):store69(0)">${owner?'求職者':'店舗'}側も試す</button>`)
 }
 function share100(){
- const link=location.origin+location.pathname+'?v=15.0'
+ const link=location.origin+location.pathname+'?v=16.0'
  open79('<h2>友達に紹介する</h2><p>公開ページのURLだけを共有します。入力内容や履歴は含まれません。</p><label>公開URL<textarea readonly rows="3" id="link100"></textarea></label><button class="primary" id="copy100">URLをコピー</button><p role="status" id="state100"></p>')
  el('link100').value=link
  const variants=document.createElement('div')
@@ -1978,7 +1974,7 @@ function share100(){
 function guide99(){
  open79(`<h2>はじめての方へ</h2>
  <p>架空のデータで、働く側と採用する側を試せます。入力はこのタブだけで使い、再読み込みで消えます。</p>
- <div class="note"><b>求職者</b><ol><li>希望条件や診断でお店を探す</li><li>気になる求人を保存して比較する</li><li>マッチして質問し、模擬面接の日時を選ぶ</li><li>提示条件と月収を確認して回答する</li></ol></div>
+ <div class="note"><b>求職者</b><ol><li>希望条件や診断でお店を探す</li><li>気になる求人を保存して比較する</li><li>マッチして質問し、面接の日程を相談する</li><li>提示条件と月収を確認して回答する</li></ol></div>
  <button class="primary" onclick="modal79().close();show(0)">求人を探す →</button>
  <h3>店舗担当者</h3><p>候補者を選び、スカウトから条件提示までを体験。選考の続きは「採用管理」から開けます。</p>
  <button class="wide" onclick="modal79().close();store69(0)">採用を体験する →</button>
@@ -2022,6 +2018,152 @@ function contact99(str){
 }
 function resetAsk99(){
  open79('<h2>最初からやり直しますか？</h2><p>両方の体験の入力内容・保存・履歴・ブロック設定をすべて消します。</p><button class="danger99" onclick="modal79().close();reset64()">消して最初から</button><button class="wide" onclick="modal79().close()">体験を続ける</button>')
+}
+
+// One interview record per demo match. Times use Tokyo local time.
+function at16(k){return k%4?hires89[Math.floor(k/4)][k%4-1]:inbox89[k/4]}
+function name16(k){return k%4?people[k%4-1][0]:profile79[0]||'ゲスト'}
+function shop16(k){return shops[Math.floor(k/4)][0]}
+function meet16(k){
+ const v=at16(k)
+ return v.meet??={slots:[],agreed:'',fixed:'',done:false,log:[]}
+}
+function keys16(){
+ return shops.flatMap((_,i)=>[0,1,2,3].map(c=>4*i+c)).filter(k=>at16(k).meet)
+}
+function ms16(s){return Date.parse(s+':00+09:00')}
+function day16(n=0){return new Date(Date.now()+32400000+n*86400000).toISOString().slice(0,10)}
+function stamp16(s){
+ const [y,m,d]=s.slice(0,10).split('-')
+ return (day16().startsWith(y)?'':y+'年')+ +m+'月'+ +d+'日（'+'日月火水木金土'[new Date(s.slice(0,10)).getUTCDay()]+'）'+s.slice(11)
+}
+function available16(k,s){
+ if(!Number.isFinite(ms16(s))||ms16(s)<=Date.now())return 'これからの日時を選んでください。'
+ if(keys16().some(j=>j!==k&&meet16(j).fixed&&!meet16(j).done&&(Math.floor(k/4)===Math.floor(j/4)||k%4===j%4)&&Math.abs(ms16(meet16(j).fixed)-ms16(s))<1800000))return 'ほかの面接と重なっています。別の日時を選んでください。'
+ return ''
+}
+function status16(m){return m.done?'面接済み':m.agreed?'店舗の登録待ち':m.slots.length?'求職者の返事待ち':m.requested?'変更を相談中':m.fixed?'面接確定':'日程を相談中'}
+function agenda16(shop,id){
+ const keys=keys16().filter(k=>(shop?Math.floor(k/4):k%4)===id)
+ const events=keys.filter(k=>meet16(k).fixed&&!meet16(k).done).sort((a,b)=>ms16(meet16(a).fixed)-ms16(meet16(b).fixed))
+ const waiting=keys.filter(k=>!meet16(k).done&&(!meet16(k).fixed||meet16(k).requested||meet16(k).slots.length))
+ function item(k,fixed){
+  const m=meet16(k)
+  return `<button class="event16" onclick="room16(${k},${shop})"><span>${fixed?stamp16(m.fixed):status16(m)}<b>${shop?safety89(name16(k))+'さん':shop16(k)}</b></span><span>${fixed?'詳細':shop&&m.agreed?'登録へ':'チャット'} ›</span></button>`
+ }
+ return `<section class="card agenda16"><div class="line"><h3>面接予定</h3><b>${events.length}件</b></div>${events.map(k=>item(k,true)).join('')||'<p>確定した予定はありません。</p>'}${waiting.length?'<h3>日程調整中</h3>'+waiting.map(k=>item(k,false)).join(''):''}<small>日本時間・面接は各30分。店舗が登録すると双方の予定に表示されます。</small></section>`
+}
+function agendaPage16(k,b){
+ context16(k,b)
+ el('screen').innerHTML=`<div class="room16"><div class="title16"><small>${b?'店舗':'求職者'}のスケジュール</small><h2>${b?shop16(k):safety89(name16(k))+'さん'}</h2></div>${agenda16(b,b?branch:k%4)}<button class="wide" onclick="room16(${k},${b})">チャットに戻る</button><button class="wide" onclick="agendaPage16(${k},${!b})">体験用 ／ ${b?'求職者':'店舗'}の予定を見る</button></div>`
+}
+function context16(k,b){
+ modal79().close();document.body.classList.remove('deck29','empty29','home28');swiping170=false
+ mode69(b);branch=Math.floor(k/4);if(k%4)candidate=k%4-1;else selected=branch
+ el('steps').innerHTML='';window.scrollTo(0,0)
+}
+function state16(k){
+ if(!(k%4))return
+ const m=meet16(k)
+ at16(k).stage=m.agreed?'登録待ち':m.slots.length?'日程返答待ち':m.requested?'相談中':m.fixed?'面接確定':'相談中'
+}
+function accept16(){
+ const k=branch*4+candidate+1
+ if(!hiring89().invite||hiring89().stage==='辞退')return
+ meet16(k);state16(k);room16(k,false)
+}
+function room16(k,b,edit=false){
+ const v=at16(k)
+ if(!v.meet)return
+ context16(k,b)
+ const m=v.meet,who=safety89(name16(k))+'さん',shop=shop16(k),next=b?'求職者':'店舗'
+ const options=m.slots.map((s,i)=>`<button class="slot16" onclick="agree16(${k},${i})">${stamp16(s)}でお願いします</button>`).join('')
+ let body=''
+ if(!m.done){
+ if(b&&edit)body=`<form class="card form16" onsubmit="propose16(event,${k})"><h3>候補日時を送る</h3><small>最大3つ・日本時間・各30分</small><div id="dates16">${input16(0)}</div><button type="button" id="more16" onclick="add16()">＋ 候補を追加</button><button class="primary" type="submit">チャットに送る</button><button class="wide" type="button" onclick="room16(${k},true)">戻る</button></form>`
+ else if(m.agreed)body=`<div class="card"><small>合意した日時</small><h2>${stamp16(m.agreed)}</h2>${b?`<p>登録すると、${who}と店舗の両方の予定に反映されます。</p><button class="primary" id="register16" onclick="register16(${k})">${m.fixed?'予定を変更する':'スケジュールに登録'}</button>`:'<p>店舗が登録すると面接が確定します。</p>'}<button class="wide" onclick="retry16(${k},${b})">別の日時を相談する</button></div>`
+ else if(m.slots.length)body=b?`<p>候補日時を送りました。返事を待っています。</p><button class="wide" onclick="room16(${k},true,true)">候補を変更する</button>`:`<div class="card"><h3>面接できる日時を選んで返信</h3>${options}<button class="wide" onclick="retry16(${k},false)">別の日を希望する</button></div>`
+ else if(!m.fixed||m.requested)body=b?`<button class="primary" id="offer16" onclick="room16(${k},true,true)">面接日時を提案する</button>`:'<p>お店からの候補日時を待っています。希望の時間帯があれば伝えておきましょう。</p>'
+ if(m.fixed&&m.requested&&!edit)body+='<button class="wide" onclick="cancel16('+k+','+b+')">面接をキャンセル</button>'
+ else if(m.fixed&&!m.agreed&&!m.slots.length&&!edit)body=`<button class="wide" onclick="${b?'room16('+k+',true,true)':'retry16('+k+',false)'}">日程の変更を相談する</button><button class="wide" onclick="cancel16(${k},${b})">面接をキャンセル</button>${b?`<button class="primary" onclick="finish16(${k})">体験用 ／ 面接を終えて条件提示へ</button>`:''}`
+ }
+ const last=m.log.slice(-4),bubble=x=>`<div class="msg16 ${x[0]===b?'mine16':''}"><small>${x[0]?shop:who}</small><div>${safety89(x[1])}</div></div>`
+ el('screen').innerHTML=`<section class="room16">
+ <div class="line"><button onclick="${b?'meeting12()':k%4?'agendaPage16('+k+',false)':"show(0);tab28('matches')"}">‹ ${b?'店舗の予定':k%4?'自分の予定':'チャット一覧'}</button><button onclick="agendaPage16(${k},${b})">予定を見る</button></div>
+ <div class="title16"><small>${b?shop+' ／ 採用担当':who+' ／ 求職者'}として操作中</small><h2>${b?who:shop}とのチャット</h2><span>${status16(m)}　・　日本時間</span></div>
+ ${m.fixed?`<div class="confirmed16"><b>${m.done?'面接済み':'登録済み'}　${stamp16(m.fixed)}</b>${m.slots.length||m.requested?'<p>変更が確定するまでは、現在の予定が有効です。</p>':''}</div>`:''}
+ ${m.log.length>4?'<details><summary>以前のメッセージ</summary>'+m.log.slice(0,-4).map(bubble).join('')+'</details>':''}
+ ${last.map(bubble).join('')}
+ ${m.slots.length&&!m.agreed&&b?'<small>提案中　'+m.slots.map(stamp16).join(' ／ ')+'</small>':''}
+ ${body}<div role="alert" id="err16"></div>
+ ${m.done?`<button class="primary" onclick="after16(${k})">面接後の条件を見る</button>`:`<form class="write16" onsubmit="say16(event,${k},${b})"><input aria-label="面接のメッセージ" id="text16" maxlength="160" required placeholder="日程について相談する"><button>送信</button></form>`}
+ <div class="switch16"><small>体験版・この画面で役割を交代できます</small><button class="wide" id="swap16" onclick="room16(${k},${!b})">${next}側に切り替える →</button></div>
+ <button class="wide" onclick="${k%4?'desk80()':'show(1)'}">${k%4?'採用管理へ':'求人のチャットへ戻る'}</button>
+ </section>`
+}
+function input16(i){
+ return `<div class="option16"><label>日付<input type="date" min="${day16()}" required value="${day16(i+1)}"></label><label>開始時間<input type="time" required value="18:00"></label>${i?'<button type="button" aria-label="候補を削除" onclick="this.parentElement.remove();el(\'more16\').hidden=false">×</button>':''}</div>`
+}
+function add16(){
+ const d=el('dates16')
+ if(d.children.length<3)d.insertAdjacentHTML('beforeend',input16(d.children.length))
+ el('more16').hidden=d.children.length>=3
+}
+function error16(t){el('err16').textContent=t;el('err16').scrollIntoView({block:'center'})}
+function say16(e,k,b){
+ e.preventDefault()
+ const t=el('text16').value.trim()
+ if(!t||contact99(t))return error16('連絡先やURLを含まないメッセージを入力してください。')
+ meet16(k).log.push([b,t]);room16(k,b)
+}
+function propose16(e,k){
+ e.preventDefault()
+ if(!owner)return
+ const m=meet16(k),a=[...document.querySelectorAll('.option16')].map(x=>[...x.querySelectorAll('input')].map(y=>y.value).join('T')).sort()
+ if(m.agreed||m.done||!a.length)return
+ for(const s of a){
+ const err=available16(k,s);if(err)return error16(err)
+ if(s===m.fixed)return error16('現在の予定と違う日時を選んでください。')
+ }
+ if(new Set(a).size!==a.length)return error16('同じ候補が含まれています。')
+ m.requested=false;m.slots=a;m.log.push([true,'次の日時でご都合はいかがですか？\n'+a.map(stamp16).join('\n')]);state16(k);room16(k,true)
+}
+function agree16(k,i){
+ const m=meet16(k),s=m.slots[i]
+ if(owner||!s||m.agreed||m.done)return
+ const err=available16(k,s);if(err)return error16(err)
+ m.agreed=s;m.log.push([false,stamp16(s)+'でお願いします。']);state16(k);room16(k,false)
+}
+function retry16(k,b){
+ const m=meet16(k);if(m.done)return
+ m.requested=!!m.fixed;m.slots=[];m.agreed='';m.log.push([b,b?'別の日時をご提案します。':'別の日時でお願いできますか？']);state16(k);room16(k,b,b)
+}
+function register16(k){
+ const v=at16(k),m=v.meet
+ if(!owner||!m?.agreed||!m.slots.includes(m.agreed)||m.done)return
+ const err=available16(k,m.agreed);if(err)return error16(err)
+ m.fixed=m.agreed;m.agreed='';m.slots=[];v.time=stamp16(m.fixed)
+ if(!(k%4))v.days=days
+ m.log.push([true,v.time+'に面接を登録しました。当日はよろしくお願いします。'])
+ state16(k);room16(k,true)
+}
+function cancel16(k,b){
+ const m=meet16(k)
+ if(!m.fixed||m.done||!confirm('双方の予定からこの面接を取り消しますか？'))return
+ m.requested=false;m.fixed='';m.agreed='';m.slots=[];at16(k).time=''
+ m.log.push([b,'面接をキャンセルしました。']);state16(k);room16(k,b)
+}
+function finish16(k){
+ const v=at16(k)
+ if(!owner||!v.meet?.fixed||v.meet.requested||v.meet.done||v.meet.slots.length)return
+ v.meet.done=true
+ if(k%4){interview=v.time;record74(2)}
+ after16(k)
+}
+function after16(k){
+ if(!meet16(k).done)return
+ if(k%4){branch=Math.floor(k/4);resume89(k%4-1)}
+ else {selected=k/4;show(3)}
 }
 
 function reset64(){compact14=true;live13=fresh13();init90();priority80=-1;area80=slot80='';notes80={};stats80={detail:0,compare:0,question:0};recent70=[];opened70.clear();visits70.fill(0);photos190=[0,0,0];ratings190={};log190=[];init170();draft170=[];extra140=[];hidden99.clear();reports99.clear();init89();shared79=[];venue79=0;profile79=['ソラ','未経験','人の話を聞くのが好きです。'];el('inner79').replaceChildren();saved.clear();only=false;order="おすすめ順";threads=shops.map(()=>[]);records=[];filters="全員";hours74=5;answers=[];branch=0;candidate=0;el('include80').checked=false;el('feedback').open=false;for(const id of ['memo','rating','output','side100','again100','lost90'])el(id).value='';clear69();days=2;wage=2500;mood='チーム重視';selected=null;rows26=[];slot='';show(0)}
@@ -2105,7 +2247,7 @@ function tab28(t){
 function home(){
 
  el('screen').innerHTML=`<section id="browse28"><div id="tools74"><div class="query13"><input id="search240" type="search" maxlength="80" aria-label="求人検索" placeholder="店名・駅名・キーワード" oninput="live13.q=this.value;draw69()"><button id="open13" class="primary" onclick="filters13()">絞り込み</button></div></div><div id="quick14"></div><div id="tags13"></div><details class="card"><summary>おすすめ順の設定</summary><small>表示する順番を変えます。求人数は変わりません。</small><div class="cols"><label>週に働ける日数<select id="days" onchange="rank()">${options([1,2,3,4,5],days,'日')}</select></label><label>希望時給<select id="wage" onchange="rank()">${[2000,2500,3000,3500,4000,4500,5000,6000].map(x=>`<option value="${x}" ${x===wage?'selected':''}>${yen(x)}以上</option>`).join('')}</select></label><label>お店の雰囲気<select id="mood" onchange="rank()">${options([...new Set(shops.map(x=>x[3]))],mood)}</select></label></div>${preference80()}<button id="apply440" class="wide" onclick="order='おすすめ順';el('sort15').value=order;draw69();this.closest('details').open=false;el('tools74').scrollIntoView()">おすすめ順で見る</button></details>
- <div class="line result13"><b id="total74" aria-live="polite"></b><button id="mode14" onclick="compact14=!compact14;mode14()"></button><select id="sort15" aria-label="並べ替え" onchange="order=this.value;draw69()">${options(['おすすめ順','時給が高い順','歩合率が高い順','駅に近い順'],order)}</select></div><small>架空の求人・夜景イラストとAIの店内イメージ</small><div id="results"></div><div id="home70"></div></section><section id="matches28" hidden><h2>マッチ・チャット</h2>${chats89() || '<p>気になるお店とマッチすると、ここから質問できます。</p><button class="primary" onclick="only=false;show(0)">お店を探す →</button>'}</section><section id="pay28" hidden><h2>給与・条件比較</h2><button class="wide" id="try110" onclick="audit110()">給与・待遇シミュレーション　→</button><button class="wide" id="pay170" onclick="payroll170()">移籍前後の給与を比較　→</button><button class="wide" onclick="if(saved.size)compare74();else{only=false;show(0)}">${saved.size?'保存した求人の条件を比較':'お店を探して比較用に保存 →'}</button></section><section id="profile28" hidden><div id="panel490"></div><details id="values140" class="card"><summary>✦　大切にしたい価値観（3問）</summary><small>回答をもとに、お店との相性を表示します。</small><div id="value140"></div><button class="wide" onclick="extra140=[];valueQuiz140();rank()">価値観の回答をクリア</button></details>
+ <div class="line result13"><b id="total74" aria-live="polite"></b><button id="mode14" onclick="compact14=!compact14;mode14()"></button><select id="sort15" aria-label="並べ替え" onchange="order=this.value;draw69()">${options(['おすすめ順','時給が高い順','歩合率が高い順','駅に近い順'],order)}</select></div><small>架空の求人・夜景イラストとAIの店内イメージ</small><div id="results"></div><div id="home70"></div></section><section id="matches28" hidden><h2>チャット・予定</h2>${agenda16(false,0)}${chats89() || '<p>気になるお店とマッチすると、ここから質問できます。</p><button class="primary" onclick="only=false;show(0)">お店を探す →</button>'}</section><section id="pay28" hidden><h2>給与・条件比較</h2><button class="wide" id="try110" onclick="audit110()">給与・待遇シミュレーション　→</button><button class="wide" id="pay170" onclick="payroll170()">移籍前後の給与を比較　→</button><button class="wide" onclick="if(saved.size)compare74();else{only=false;show(0)}">${saved.size?'保存した求人の条件を比較':'お店を探して比較用に保存 →'}</button></section><section id="profile28" hidden><div id="panel490"></div><details id="values140" class="card"><summary>✦　大切にしたい価値観（3問）</summary><small>回答をもとに、お店との相性を表示します。</small><div id="value140"></div><button class="wide" onclick="extra140=[];valueQuiz140();rank()">価値観の回答をクリア</button></details>
  <details class="card"><summary>✦　働き方の相性診断（3問）</summary><small>回答はこの画面だけで使います。</small><div id="quiz"></div><button class="wide" onclick="answers=[];quiz69();rank()">回答をクリア</button></details><div id="type69" aria-live="polite"></div><details class="card"><summary>初めての方へ</summary><div class="hero"><small class="logo90">☾ ヨルミー</small><h1>私らしい夜、見つかる。</h1><p>架空の求人で、マッチから条件比較まで。<br>ログイン不要・約3分</p><button class="jump100" onclick="only=false;show(0)">求人を見る　→</button>
  <svg viewBox="0 0 640 78" aria-hidden="true"><path fill="#332754" d="M0 55L260 25 380 50 510 30 640 52V78H0Z"/>${Array.from({length:32},(_,i)=>{const y=20+(i*29%48);return '<rect x="'+i*20+'" y="'+y+'" width="21" height="70" fill="#1a1836"/><path d="M'+(i*20+4)+' '+(y+6)+'h3m4 0h3m-10 6h3" stroke="#f8d591" stroke-width="2"/>'}).join('')}<path d="M480 74L496 8 512 74M486 51H506M490 35H502" fill="none" stroke="#292140" stroke-width="4"/><path stroke="#f2ce93" stroke-width="3" d="M488 46H504M492 27H500"/></svg></div>
 </details></section>`
@@ -2122,8 +2264,8 @@ function panel(title,content){
 }
 function match(){
  const v=active89(),first=!v.active
- v.active=true;v.count=Math.max(...inbox89.map(x=>x.count))+1
- panel(first?'メッセージを送ろう':'お店との会話',`<div class="chat55"><span aria-hidden="true" class="scene79 s${selected}0"></span><div><strong>${shops[selected][0]}</strong><small>店舗担当者（自動応答）</small></div><button class="quiet99" onclick="safety99(selected)">通報・ブロック</button></div><div class="bubble">はじめまして。どの条件を確認したいですか？</div><div id="reply"></div><div class="choices"><button onclick="reply74(0)">勤務日数について聞く</button><button onclick="reply74(1)">給与について聞く</button><button onclick="reply74(2)">雰囲気について聞く</button><button onclick="reply74(3)">研修について聞く</button></div><button class="primary" onclick="show(2)">${v.time?'予約：'+v.time+' ／ 変更':'面接日程の調整へ →'}</button>`)
+ meet16(4*selected);v.active=true;v.count=Math.max(...inbox89.map(x=>x.count))+1
+ panel(first?'メッセージを送ろう':'お店との会話',`<div class="chat55"><span aria-hidden="true" class="scene79 s${selected}0"></span><div><strong>${shops[selected][0]}</strong><small>店舗担当者（自動応答）</small></div><button class="quiet99" onclick="safety99(selected)">通報・ブロック</button></div><div class="bubble">はじめまして。どの条件を確認したいですか？</div><div id="reply"></div><div class="choices"><button onclick="reply74(0)">勤務日数について聞く</button><button onclick="reply74(1)">給与について聞く</button><button onclick="reply74(2)">雰囲気について聞く</button><button onclick="reply74(3)">研修について聞く</button></div><button class="primary" onclick="show(2)">${status16(v.meet)}　／　面接チャット →</button>`)
  el('reply').parentElement.classList.add('thread490')
  if(first)el('reply').parentElement.insertAdjacentHTML('afterbegin','<div role="status" class="night430 match430"><span class="spark55" aria-hidden="true"><i style="--sx:72%;--sy:11%;--delay:0ms">✦</i><i style="--sx:93%;--sy:51%;--delay:65ms">✦</i><i style="--sx:61%;--sy:26%;--delay:130ms">✦</i><i style="--sx:83%;--sy:66%;--delay:195ms">✦</i><i style="--sx:94%;--sy:13%;--delay:260ms">✦</i></span><small>IT’S A MATCH　 ✦</small><h2>マッチ成立！</h2><p>'+shops[selected][0]+' とマッチ。条件を聞いてみよう。</p></div>')
  compose89()
@@ -2132,10 +2274,8 @@ function match(){
  writer.insertAdjacentHTML("beforebegin",memo80(selected)+ask600())
  reply74();el("reply").scrollTop=el("reply").scrollHeight
 }
-function date(){
- panel('面接の候補を選ぶ','<h3>'+shops[selected][0]+'</h3><p>日時を選ぶと模擬面接後の条件が届きます。実際の予約は入りません。</p><div class="choices">'+slots80[selected].map(k=>'来週の'+times[k]).map(t=>`<button aria-pressed="${active89().time===t}" onclick="choose89(this.textContent)">${t}</button>`).join('')+'</div><button onclick="show(1)">← 会話へ戻る</button>')
-}
-function offer(){
+function date(){room16(selected*4,false)}
+function offer(){if(!active89().meet?.done)return date();
  slot=active89().time
  const a=shops[selected],r={ticket:ticket26,base:a.slice(4,7),days:Math.max(active89().days,a[6]),rate:a[7],pct:a[8]}
  rows26=[r]
@@ -2149,7 +2289,7 @@ function visit70(i){
  if(el('home70'))home70()
 }
 function home70(){
- const times=inbox89.filter(v=>v.time),fresh=live90().filter(i=>!hidden99.has(i)&&!opened70.has(i)&&!inbox89[i].active)
+ const times=inbox89.filter(v=>v.time&&!v.meet?.done),fresh=live90().filter(i=>!hidden99.has(i)&&!opened70.has(i)&&!inbox89[i].active)
  el('home70').innerHTML=` <div class="minis70"><button onclick="invites70()">スカウト <b>${live90().length?'新着 '+fresh.length:'受信OFF'}</b></button><button onclick="tab28('matches')">面接予定 <b>${times.length}件</b></button><button onclick="tab28('pay')">給与比較 ↗</button></div>
  ${recent70.filter(i=>!hidden99.has(i)).length?'<details><summary>最近見た店舗</summary>'+recent70.filter(i=>!hidden99.has(i)).map(i=>'<button onclick="detail79('+i+')">'+shops[i][0]+'</button>').join('')+'</details>':''}`
 }
@@ -2159,7 +2299,7 @@ function invites70(){
  ids.forEach(i=>opened70.add(i));if(el('home70'))home70()
 }
 function tourStart70(k=0){
- const [heading,body]=[['写真でお店を探す','店名や駅名で検索。写真で詳細を開き、気になるお店を保存して比較できます。'],['お店と話す','店舗詳細やスカウトからマッチ。希望と違う条件を質問して、面接日時を選びます。'],['条件を見比べる','面接後の条件と求人を比較。給与の詳細で売上・保証額・費用を変えてみましょう。']][k]
+ const [heading,body]=[['写真でお店を探す','店名や駅名で検索。写真で詳細を開き、気になるお店を保存して比較できます。'],['お店と話す','店舗詳細やスカウトからマッチ。希望と違う条件を質問して、面接日時を相談します。'],['条件を見比べる','面接後の条件と求人を比較。給与の詳細で売上・保証額・費用を変えてみましょう。']][k]
  open79(`<div class="night430"><small>使い方　 0${k+1}　—　03</small><h2>${heading}</h2><p>${body}</p></div><button class="primary" onclick="${k<2?'tourStart70('+(k+1)+')':'modal79().close();backJobs12()'}">${k<2?'次へ →':'お店を探す'}</button>`)
 }
 function trust70(i){
@@ -2175,9 +2315,6 @@ function export70(){
 }
 
 let priority80=-1,area80='',slot80='',notes80={},stats80={detail:0,compare:0,question:0}
-const slots80=[[0,1],[1,2],[0,2]]
-slots80.push(...[[0, 1], [1, 2], [0, 1], [0, 2], [1, 2], [0, 1, 2], [0, 2], [1, 2], [0, 2], [0, 1], [1, 2], [0, 1], [0, 1, 2], [0, 2], [1, 2]])
-const day80=['火曜','木曜','土曜']
 function score80(i){
  const l=rows600(i),weight=j=>j===priority80?3:1
  return Math.round(100*l.reduce((s,x,j)=>s+weight(j)*+x[3],0)/(l.length+(priority80<0?0:2)))
@@ -2193,7 +2330,7 @@ function questions80(i){
 }
 function note80(i,j,on){let x=new Set(notes80[i]);on?x.add(j):x.delete(j);notes80[i]=[...x];if(on)stats80.question++}
 function memo80(i){return notes80[i]?.length?'<div class="panel80"><b>面接メモ ・ 非公開</b>'+notes80[i].map(j=>'<p>□ '+topics80(i)[j][1]+'</p>').join('')+'</div>':''}
-function card80(i){return '<div class="tag80">面接枠　'+slots80[i].map(x=>times[x]).join('　')+'</div>'}
+function card80(i){return '<div class="tag80">面接の日程はマッチ後にチャットで相談できます。</div>'}
 function desk80(){boardTab90='all';if(modal79().open)modal79().close();swiping170=false;sort89='すべて';store69(0);tab90('all')}
 function incoming80(){return hires89.flatMap((row,b)=>hidden99.has(b)?[]:row.flatMap((h,c)=>h.invite?[{h,b,c}]:[]))}
 function box80(){
@@ -2205,7 +2342,7 @@ function role80(text,title,sub){
  document.body.classList.remove("home28","deck29","empty29");swiping170=false;mode69(true)
  const step=hiring89().log?.length?3:2
  el("steps").innerHTML=["候補","スカウト","面接","条件提示"].map((t,i)=>`<span class="${i<=step?"on":""}">${i+1} ${t}</span>`).join("")
- return `<div class="role12"><b>${text==='求職者の視点'?people[candidate][0]+'さん役で'+(hiring89().stage==='辞退'||hiring89().log?.at(-1)?.answer?'結果を確認':hiring89().time?'提案に回答':'日程を選択'):'店舗役で日程を提案'}</b><button onclick="store69(0);start100(true)">採用管理へ</button></div><section class="hero80"><small>${text}　／　体験</small><h2>${title}</h2><div>${sub}</div></section>`
+ return `<div class="role12"><b>${text==='求職者の視点'?people[candidate][0]+'さん役で'+(hiring89().stage==='辞退'||hiring89().log?.at(-1)?.answer?'結果を確認':hiring89().time?'提案に回答':'スカウトを確認'):'店舗役で日程を提案'}</b><button onclick="store69(0);start100(true)">採用管理へ</button></div><section class="hero80"><small>${text}　／　体験</small><h2>${title}</h2><div>${sub}</div></section>`
 }
 function applicant80(){
  const h=hiring89(),a=shops[branch],c=people[candidate]
@@ -2213,21 +2350,10 @@ function applicant80(){
  el('screen').innerHTML=role80('求職者の視点',c[0]+'さんへのスカウト',a[0]+'　／　'+a[1]+' ・ '+a[2])+`<section class="panel80"><small>01　 /　 お店の提案</small><p>${safety89(h.invite)}</p>
  <div class="split80"><div>希望時給<b>${yen(c[2])}〜</b></div><div>提案時給<b>${yen(h.first[0])}</b></div><div>希望日数<b>週${c[1]}日</b></div><div>提案日数<b>週${h.first[1]}日</b></div></div>
  <p>${c[1]!==h.first[1]?'希望と勤務日数が違います。':''}${h.first[0]<c[2]?'希望時給を下回ります。':''}${h.first[2]==='要相談'?'保証期間は未確定です。':''}</p><b>${c[0]}さんが重視すること</b><p>${profiles170[candidate].goal}</p></section>
- <section class="panel80"><h3>${h.stage==='辞退'?'辞退しました':'面接するならいつ？'}</h3>${h.stage==='辞退'?'':`<p>日程を選ぶと承諾になります。次は店舗役で面接後の条件を提示します。</p><div class="choices">${available80().map(k=>`<button onclick="book80(${k})" ${busy80(k)?'disabled':''}>${times[k]}${busy80(k)?' 予約済み':''}</button>`).join('')}</div>
- ${available80().every(busy80)?'<p>空き枠がありません。担当者に別日を相談してください。</p>':''}<button class="wide" onclick="pause80('相談中')">先に条件・日程を相談</button><button class="wide" onclick="pause80('辞退')">今回は辞退する</button>`}</section><button class="wide" onclick="desk80()">店舗の採用管理へ</button>`
+ <section class="panel80"><h3>${h.stage==='辞退'?'辞退しました':'お店と話してみますか？'}</h3>${h.stage==='辞退'?'':`<p>承諾するとマッチが成立し、チャットで面接日時を相談できます。</p><button class="primary" id="accept16" onclick="accept16()">承諾してチャットへ</button><button class="wide" onclick="history80('辞退');hiring89().stage='辞退';desk80()">今回は辞退する</button>`}</section><button class="wide" onclick="desk80()">店舗の採用管理へ</button>`
  window.scrollTo(0,0)
 }
-function busy80(k){return hires89[branch].some((h,i)=>i!==candidate&&h.time===times[k])}
-function book80(k){const h=hiring89();if(!h.invite||h.time||h.stage==='辞退'||!available80().includes(k)||busy80(k))return
- interview=times[k];h.agreed70=true;record74(2);store69(3)}
 function history80(status){sort89="すべて";records.unshift({branch,candidate,status,invitation,when:hiring89().time||""});records.length=Math.min(30,records.length)}
-function pause80(s){let h=hiring89();if(h.stage!==s)history80(s);h.stage=s
- if(s==='辞退')return desk80()
- el('screen').innerHTML=role80('店舗の視点','面接前の相談',people[candidate][0]+'さんからの質問')+'<section class="panel80"><p>'+people[candidate][4]+' ほかの面接日も相談できますか？</p><p>初回提案を残したまま、面接枠を再提案できます。</p>'+[0,1,2].filter(k=>!busy80(k)).map(k=>'<button class="wide" onclick="extra80('+k+')">'+times[k]+' を提案する</button>').join('')+'<button class="wide" onclick="desk80()">保留して採用管理へ</button></section>'
- window.scrollTo(0,0)
-}
-function extra80(k){history80("面接枠を再提案");hiring89().extra=k;hiring89().stage='返事待ち';applicant80()}
-function available80(){return [...new Set([...slots80[branch],hiring89().extra].filter(Number.isInteger))]}
 function form80(){
  const h=hiring89(),a=shops[branch],prev=h.log?.at(-1)
  return `<div class="split80"><label>売上バック<select id="pct80">${options([...new Set([a[5],a[8],20,30,40,50,60])],prev?.pct??a[8],'%')}</select></label><label>時給保証<select id="guard80">${options(['要相談','1カ月','3カ月','保証なし'],prev?.guard??h.first[2])}</select></label></div><label>4週間の費用（円）<input type="number" id="cost80" placeholder="未確認" min="0" max="1000000" step="1" value="${prev?.cost??''}"></label><label>条件の補足<select id="reason80">${options(['説明待ち','掲載条件を維持','保証期間中の条件','勤務日数に応じた提案','本人との相談による変更'],prev?.reason||'説明待ち')}</select></label><p id="error80" role="alert"></p>`
@@ -2273,7 +2399,7 @@ function answer80(answer){
 }
 function restart80(i){document.body.classList.remove('home28','deck29','empty29');swiping170=false;mode69(true);
  candidate=i;const h=hiring89();invitation=h.invite;interview=h.time
- if(h.stage==='相談中')return pause80('相談中')
+ if(h.meet&&!h.meet.done)return room16(branch*4+i+1,true)
  if(h.log?.length&&h.stage!=='再相談')return review80()
  if(h.invite&&!h.time)return applicant80()
  store69(h.time?3:1)
@@ -2351,7 +2477,7 @@ function quick80(){
  branch=0;candidate=0;store69(0);resume89(0)
 }
 function pitch80(){
- open79(`<div class="hero80"><small class="logo90">☾ ヨルミー</small><h2>時給が500円上がっても、<br>収入が下がる？</h2><div>求人から条件の再相談まで、両方の立場で試せます。</div></div><section class="panel80"><small>新宿　／　CROWN × アオさん　・　架空</small><h3>約90秒の採用体験</h3><p>① 店舗として、時給2,500円・歩合50%で招待。</p><p>② アオさんとして面接日時を選択。</p><p>③ 店舗として時給3,000円・歩合40%を提示。</p><p>④ 売上80万円で差を確認し、再相談してみましょう。</p><button class="primary" onclick="quick80()">${hires89[0][0].invite?'前回の提案を開く':'条件を作る →'}</button><p>この端末内で役割を切り替えます。応募や送信は行いません。</p></section>`)
+ open79(`<div class="hero80"><small class="logo90">☾ ヨルミー</small><h2>時給が500円上がっても、<br>収入が下がる？</h2><div>求人から条件の再相談まで、両方の立場で試せます。</div></div><section class="panel80"><small>新宿　／　CROWN × アオさん　・　架空</small><h3>約90秒の採用体験</h3><p>① 店舗として、時給2,500円・歩合50%で招待。</p><p>② マッチ後にチャットで日程を決め、店舗役で予定を登録。</p><p>③ 店舗として時給3,000円・歩合40%を提示。</p><p>④ 売上80万円で差を確認し、再相談してみましょう。</p><button class="primary" onclick="quick80()">${hires89[0][0].invite?'前回の提案を開く':'条件を作る →'}</button><p>この端末内で役割を切り替えます。応募や送信は行いません。</p></section>`)
 }
 function record80(){
  return '操作の記録（この端末のみ）　求人詳細 '+stats80.detail+'回 ／ 比較 '+stats80.compare+'回 ／ 質問選択 '+stats80.question+'回 ／ 提示 '+hires89.flat().reduce((n,h)=>n+(h.log?.length||0),0)+'回 ／ 再相談 '+hires89.flat().reduce((n,h)=>n+(h.log||[]).filter(x=>x.answer==='再相談').length,0)+'回'
